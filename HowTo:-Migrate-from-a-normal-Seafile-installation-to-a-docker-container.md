@@ -17,6 +17,10 @@
 ### 1. Option: Map MySQL-Port 3306 to Docker Container
 ### 2. Option: User /var/lib/mysql as a persistent Volume
 
+Backup your existing MySQL-directory
+    sudo mkdir -p /backup/seafile-migration/
+    sudo cp -R /var/lib/mysql /backup/seafile-migration/ 
+
 ## 3. Step - Seafile-Data Migration
 
 
