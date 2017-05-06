@@ -12,10 +12,11 @@
     sudo ./launcher bootstrap
     sudo ./launcher start
 
-##  2. Step - Choose your way to go
+##  2. Step - MySQL: Choose your way to go
 
 ### 1. Option: Map MySQL-Port 3306 to Docker Container
 ### 2. Option: User /var/lib/mysql as a persistent Volume
 
+## 3. Step - Seafile-Data Migration
 
 
