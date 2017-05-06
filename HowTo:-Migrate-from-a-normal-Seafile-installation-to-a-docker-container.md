@@ -15,11 +15,20 @@
 ##  2. Step - MySQL: Choose your way to go
 
 ### 1. Option: Map MySQL-Port 3306 to Docker Container
-### 2. Option: User /var/lib/mysql as a persistent Volume
+
+### 2. Option: Use /var/lib/mysql as a persistent Volume
 
 Backup your existing MySQL-directory
+
     sudo mkdir -p /backup/seafile-migration/
     sudo cp -R /var/lib/mysql /backup/seafile-migration/ 
+
+Change username and password in
+
+    shared/seafile/conf/ccnet.conf
+    shared/seafile/conf/seafile.conf
+    shared/seafile/conf/seahub_settings.py
+   
 
 ## 3. Step - Seafile-Data Migration
 
